@@ -10,7 +10,3 @@
 # Rhino
 
 # Khora
-
-# Cyath Spin2Win
-
-# Tombfacemelter
