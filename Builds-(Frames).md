@@ -7,7 +7,7 @@
 # Inaros
 
 # Itzal
-##Speed/Ability | 2 Forma  
+## Speed/Ability | 2 Forma  
 [[https://github.com/mgalvey/warblade-notes/blob/master/itzal.png|Itzal Build]]  
 
 # Khora
