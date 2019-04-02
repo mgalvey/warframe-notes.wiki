@@ -4,9 +4,12 @@
 ## Eidolon | ? (3) Forma  
 [[https://github.com/mgalvey/warblade-notes/blob/master/chroma-eidolon.png|Chroma Eidolon Build]]  
 
-
 # Inaros
 
-# Rhino
+# Itzal
+##Speed/Ability | 2 Forma  
+[[https://github.com/mgalvey/warblade-notes/blob/master/itzal.png|Itzal Build]]  
 
 # Khora
+
+# Rhino
