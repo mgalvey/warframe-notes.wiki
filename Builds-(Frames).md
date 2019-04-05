@@ -11,5 +11,10 @@
 [[https://github.com/mgalvey/warblade-notes/blob/master/itzal.png|Itzal Build]]  
 
 # Khora
+## ESO Whip Dip
+[[https://github.com/mgalvey/warblade-notes/blob/master/khora-whip-dip.png|ESO Build]]
+
+## ESO Cyath Config
+[[https://github.com/mgalvey/warblade-notes/blob/master/cyath-khora.png|ESO Khora Cyath Build]]
 
 # Rhino
