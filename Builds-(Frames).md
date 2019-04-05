@@ -13,6 +13,11 @@
 # Khora
 ## ESO Whip Dip
 [[https://github.com/mgalvey/warblade-notes/blob/master/khora-whip-dip.png|ESO Build]]
+### Usage Notes
+1. Use your 2 to grab enemies and assemble them into a pile.
+2. Use 1 on them until they die.
+3. Repeat forever.
+4. Everything dead.
 
 ## ESO Cyath Config
 [[https://github.com/mgalvey/warblade-notes/blob/master/cyath-khora.png|ESO Khora Cyath Build]]
