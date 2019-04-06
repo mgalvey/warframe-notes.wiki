@@ -1,1 +1,1 @@
-Welcome to the warblade-notes wiki!
+Welcome to the warframe-notes wiki!
