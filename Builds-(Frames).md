@@ -16,9 +16,9 @@
 ### Other Equipment and Config
 Make Zenurik your primary school and max Energizing Dash as soon as possible.
 
-Magus Elevate is an important live arcane, arguably for any caster frame. Equip your operator with two maxed copies.
+Magus Elevate is arguably an important live arcane, for any caster frame in ESO. Equip your operator with two maxed copies.
 ### Usage Notes
-When entering a zone, immediately ensnare (2) the first enemy you see, go into operator, and dash nearly straight down in order to proc Energizing Dash. Exit operator and start at step 2 below. If Energizing Dash is maxed, you'll want to make sure to dash into the ground at least every 30 seconds to keep your energy regen going.
+When entering a zone, immediately ensnare (2) the first enemy you see, go into operator, and dash nearly straight down in order to proc Energizing Dash. Exit operator and start at step 2 below. If Energizing Dash is maxed, you'll want to make sure to dash into the ground at least every 30 seconds to keep your energy regen going. If you run low on health, go in and out of operator once or twice to get it back up.
 
 General procedure:
 1. Use your 2 to grab enemies and assemble them into a pile.
