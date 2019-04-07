@@ -13,13 +13,20 @@
 # Khora
 ## ESO Whip Dip | 1 Forma
 [[https://github.com/mgalvey/warframe-notes/blob/master/khora-whip-dip.png|ESO Build]]
+### Other Equipment and Config
+Make Zenurik your primary school and max Energizing Dash as soon as possible.
+Magus Elevate is an important live arcane, arguably for any caster frame. Equip your operator with two maxed copies.
 ### Usage Notes
+When entering a zone, immediately ensnare (2) the first enemy you see, go into operator, and dash nearly straight down in order to proc Energizing Dash. Exit operator and start at step 2 below. If Energizing Dash is maxed, you'll want to make sure to dash into the ground at least every 30 seconds to keep your energy regen going.
+
+General procedure:
 1. Use your 2 to grab enemies and assemble them into a pile.
 2. Use 1 on them until they die.
 3. Repeat forever.
 4. Everything dead.
 
 ## ESO Cyath Config
+This could really be any weapon you have a decent riven and / or stance for. Check the wiki page for whiplash to see which stats affect its damage.
 [[https://github.com/mgalvey/warframe-notes/blob/master/cyath-khora.png|ESO Khora Cyath Build]]
 
 # Rhino
