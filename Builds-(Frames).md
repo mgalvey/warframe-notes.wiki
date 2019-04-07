@@ -10,8 +10,8 @@
 ## Speed/Ability | 2 Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/itzal.png|Itzal Build]]  
 
-# Khora | 1 Forma
-## ESO Whip Dip
+# Khora
+## ESO Whip Dip | 1 Forma
 [[https://github.com/mgalvey/warframe-notes/blob/master/khora-whip-dip.png|ESO Build]]
 ### Usage Notes
 1. Use your 2 to grab enemies and assemble them into a pile.
