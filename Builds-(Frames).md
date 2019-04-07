@@ -10,7 +10,7 @@
 ## Speed/Ability | 2 Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/itzal.png|Itzal Build]]  
 
-# Khora
+# Khora | 1 Forma
 ## ESO Whip Dip
 [[https://github.com/mgalvey/warframe-notes/blob/master/khora-whip-dip.png|ESO Build]]
 ### Usage Notes
