@@ -13,6 +13,10 @@
 # Khora
 ## ESO Whip Dip | 1 Forma
 [[https://github.com/mgalvey/warframe-notes/blob/master/khora-whip-dip.png|ESO Build]]
+
+## ESO Umbral | 6 Forma
+[[https://github.com/mgalvey/warframe-notes/blob/master/khora-umbral.png|ESO Build with Umbral mods]]
+
 ### Other Equipment and Config
 Make Zenurik your primary school and max Energizing Dash as soon as possible.
 
