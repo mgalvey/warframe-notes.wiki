@@ -4,6 +4,8 @@
 ### Usage Notes
 Image above shows 1 forma, but it isn't required to max every mod shown. Equipping a decaying dragon key can help with energy upkeep due to Hunter Adrenaline, but will make staying alive harder. Do it if you can survive reliably. Zenurik's Energizing Dash is also helpful for energy. Arcane Guardian should make this build a bloody beast and very difficult to kill (needs to be tested). Adaptation may also be pretty effective on this, perhaps replacing hunter adrenaline if ED is enough for upkeep.
 
+Bring a weapon you don't have to aim too much in order to spread spores with Toxic Lash (3) active. The Ignis [Wraith] is well-suited to this task.
+
 # Chroma (Prime)
 ## Profit Taker Orb | ? (3) Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/chroma-orb.png|Chroma Orb Build]]  
