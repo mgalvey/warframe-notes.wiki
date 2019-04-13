@@ -1,3 +1,9 @@
+# Saryn Prime
+## General / ESO  | 1 Forma
+[[https://github.com/mgalvey/warframe-notes/blob/master/saryn-prime.png|Saryn Prime Build]]   
+### Usage Notes
+Equipping a decaying dragon key can help with energy upkeep but will make staying alive harder. Do it if you can survive reliably. Zenurik's Energizing Dash is also helpful for energy.
+
 # Chroma (Prime)
 ## Profit Taker Orb | ? (3) Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/chroma-orb.png|Chroma Orb Build]]  
