@@ -7,9 +7,9 @@ Image above shows 1 forma, but it isn't required to max every mod shown. Equippi
 Bring a weapon you don't have to aim too much in order to spread spores with Toxic Lash (3) active. The Ignis [Wraith] is well-suited to this task.
 
 # Chroma (Prime)
-## Profit Taker Orb | ? (3) Forma  
+## Profit Taker Orb | 5 (3) Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/chroma-orb.png|Chroma Orb Build]]  
-## Eidolon | ? (3) Forma  
+## Eidolon | 5 (3) Forma  
 [[https://github.com/mgalvey/warframe-notes/blob/master/chroma-eidolon.png|Chroma Eidolon Build]]  
 
 # Inaros
