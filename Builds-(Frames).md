@@ -9,8 +9,10 @@ Bring a weapon you don't have to aim too much in order to spread spores with Tox
 ## ESO Umbral  | 5 (4) Forma | 
 [[https://github.com/mgalvey/warframe-notes/blob/master/saryn-umbral.png|Saryn ESO Build with Umbral Mods]]   
 ### Usage Notes
-Unlike the build above, this version does not have Hunter Adrenaline or Regenerative Molt. Instead of spreading spores with Toxic Lash, spores are spread by killing affected enemies. Instead of casting Molt to heal, I use Healing Return on a melee weapon to restore health with every attack. The melee I use is a Blood Rush Cyath (with Healing Return, obviously).  
+Unlike the build above, this version does not have Hunter Adrenaline or Regenerative Molt. Instead of spreading spores with Toxic Lash, spores are spread by killing affected enemies. Instead of casting Molt to heal, I use Healing Return on a melee weapon to restore health with every attack. The melee I use is a Blood Rush Cyath (with Healing Return, obviously). Ability damage is also much lower in this build, because having it too high causes enemies to die too quickly to effectively spread spores.  
+
 Start each zone by casting Spores on a nearby enemy, then kill it to spread the spores everywhere. From then on, look around for the damage numbers indicating a spored enemy and go kill them to spread spores more. If the enemies closest to you are not spored, cast Spores on them before killing them. If there are no enemies close to you, cast Toxic Lash followed by Miasma to damage faraway enemies and spread more spores. Eventually the spore damage will become too high and you won't be able to get to enemies before they die from the spore DOT. Cast more spores to drop the DOT damage by 20% each time.  
+
 For regular Sanctuary Onslaught replace Umbral Intensify with extra Ability Duration or Health/Armor. Constitution is a good choice. 
 
 # Chroma (Prime)
