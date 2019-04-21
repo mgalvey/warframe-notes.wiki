@@ -1,5 +1,5 @@
 # Saryn (Prime)
-## General / ESO  | ? (0) Forma | [Builder Link](http://warframe-builder.com/Warframes/Builder/Saryn_Prime/t_30_3000402040_2-4-10-4-2-5-5-0-5-6-5-5-51-8-5-255-9-3-411-6-10-471-7-3-859-3-5-866-1-5_5-5-866-11-4-9-859-7-2-6-6-11-411-8-471-9-51-14-255-7_0/en/1-0-44)
+## General / ESO  | 1 (0) Forma | [Builder Link](http://warframe-builder.com/Warframes/Builder/Saryn_Prime/t_30_3000402040_2-4-10-4-2-5-5-0-5-6-5-5-51-8-5-255-9-3-411-6-10-471-7-3-859-3-5-866-1-5_5-5-866-11-4-9-859-7-2-6-6-11-411-8-471-9-51-14-255-7_0/en/1-0-44)
 [[https://github.com/mgalvey/warframe-notes/blob/master/saryn-prime.png|Saryn Prime Build]]   
 ### Usage Notes
 Image above shows 1 forma, but it isn't required to max every mod shown. Equipping a decaying dragon key can help with energy upkeep due to Hunter Adrenaline, but will make staying alive harder. Do it if you can survive reliably. Zenurik's Energizing Dash is also helpful for energy. Arcane Guardian should make this build a bloody beast and very difficult to kill (needs to be tested). Adaptation may also be pretty effective on this, perhaps replacing hunter adrenaline if ED is enough for upkeep.
