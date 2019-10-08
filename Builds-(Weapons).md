@@ -1,5 +1,5 @@
 # Cyath  
-## Spin To Win (Healing Return)
+## Spin To Win (Healing Return) | 4 Forma
 [[https://github.com/mgalvey/warframe-notes/blob/master/Cyath%20-%20Seekalla%20-%20Vargeet%20Ruhang%20II%20-%20Healing%20Return.png|Cyath Healing Return]]
 Strike:  Cyath  
 Grip: Seekalla  
