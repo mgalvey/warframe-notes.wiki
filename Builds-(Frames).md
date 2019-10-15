@@ -44,7 +44,7 @@ Equipping a decaying dragon key can help with energy upkeep due to Hunter Adrena
 
 Bring a weapon you don't have to aim too much in order to spread spores with Toxic Lash (3) active. The Ignis [Wraith] is well-suited to this task.
 
-## ESO Umbral  | 5 (4) Forma | 
+## ESO Umbral  | 5 (4) Forma | [Builder Link](http://warframe-builder.com/Warframes/Builder/Saryn_Prime/t_30_2334000334_4-2-5-5-7-5-8-8-5-46-3-5-611-9-5-613-0-5-859-1-5-873-4-10-874-6-8-875-5-8_613-5-859-4-4-5-46-6-873-16-875-14-874-14-5-5-8-14-611-5_0)*
 [[https://github.com/mgalvey/warframe-notes/blob/master/saryn-umbral.png|Saryn ESO Build with Umbral Mods]]   
 ### Usage Notes
 Unlike the build above, this version does not have Hunter Adrenaline or Regenerative Molt. Instead of spreading spores with Toxic Lash, spores are spread by killing affected enemies. Instead of casting Molt to heal, I use Healing Return on a melee weapon to restore health with every attack. The melee I use is a Blood Rush Cyath (with Healing Return, obviously). Ability damage is also much lower in this build, because having it too high causes enemies to die too quickly to effectively spread spores.  
